@@ -15,7 +15,7 @@
 //
 // capture() solo lee. si tiene que bindear algo para consultarlo lo restaura despues.
 // los errores de gl que tire tu app se vacian y aparecen en la pestaña errors.
-// necesita contexto gl 3.3+ si o si  !!
+// necesita contexto gl 3.3+ si o si  !!x
 #pragma once
 
 #include <algorithm>
